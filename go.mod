@@ -3,8 +3,8 @@ module github.com/creachadair/badgerstore
 go 1.26.0
 
 require (
-	github.com/creachadair/ffs v0.18.6
-	golang.org/x/sys v0.47.0 // indirect
+	github.com/creachadair/ffs v0.18.7
+	golang.org/x/sys v0.50.0 // indirect
 )
 
 require (
@@ -14,7 +14,7 @@ require (
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/creachadair/mds v0.31.0 // indirect
+	github.com/creachadair/mds v0.32.0 // indirect
 	github.com/dgraph-io/ristretto/v2 v2.4.0 // indirect
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/go-logr/logr v1.4.3 // indirect
@@ -26,6 +26,6 @@ require (
 	go.opentelemetry.io/otel v1.43.0 // indirect
 	go.opentelemetry.io/otel/metric v1.43.0 // indirect
 	go.opentelemetry.io/otel/trace v1.43.0 // indirect
-	golang.org/x/crypto v0.55.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
